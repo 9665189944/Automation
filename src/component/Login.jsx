@@ -21,7 +21,7 @@ function Login() {
     setLoading(true);
 
     try {
-      const resp = await fetch(`${CONFIG.BASE_API_URL}/api/users/login`, {
+      const resp = await fetch(`${CONFIG.BASE_API_URL}api/users/login`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ userId, password })
