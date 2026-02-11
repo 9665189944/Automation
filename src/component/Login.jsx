@@ -166,7 +166,7 @@ const styles = {
     marginTop: "20px",
     width: "100%",
     padding: "10px",
-    backgroundColor: "#e1451a",
+    backgroundColor: "#FF462D",
     color: "#fff",
     border: "none",
     borderRadius: "4px",

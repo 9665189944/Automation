@@ -95,31 +95,31 @@ function AutomationShOutput() {
 
       {!loading && (
         <>
-           <h4 style={{ marginTop: 20 }}>Send Mail</h4>
+          <h4 style={{ marginTop: 20 }}>Send Mail</h4>
 
-              <input
-                type="text"
-                value={emails}
-                onChange={e => setEmails(e.target.value)}
-                placeholder="Enter email(s), comma separated"
-                style={{
-                  width: "100%",
-                  padding: 8,
-                  marginBottom: 10,
-                }}
-              />
+          <input
+            type="text"
+            value={emails}
+            onChange={e => setEmails(e.target.value)}
+            placeholder="Enter email(s), comma separated"
+            style={{
+              width: "100%",
+              padding: 8,
+              marginBottom: 10,
+            }}
+          />
 
-              <button
-                onClick={sendMail}
-                disabled={mailSending}
-              >
-                {mailSending ? "Sending..." : "Send Report via Mail"}
-              </button>
+          <button
+            onClick={sendMail}
+            disabled={mailSending}
+          >
+            {mailSending ? "Sending..." : "Send Report via Mail"}
+          </button>
 
-              {mailStatus && (
-                <p style={{ marginTop: 10 }}>{mailStatus}</p>
-              )}
-              
+          {mailStatus && (
+            <p style={{ marginTop: 10 }}>{mailStatus}</p>
+          )}
+
           <h4 style={{ marginTop: 20 }}>Execution Message</h4>
           <pre style={{ background: "#f7f7f7", padding: 10 }}>
             {message}
@@ -134,7 +134,7 @@ function AutomationShOutput() {
                 dangerouslySetInnerHTML={{ __html: htmlContent }}
               />
 
-           
+
             </>
           )}
         </>

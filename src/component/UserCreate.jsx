@@ -114,7 +114,7 @@ function UserCreate() {
                             </div>
                         </div>
 
-                               <div className="d-flex gap-2 mt-3">
+                        <div className="d-flex gap-2 mt-3">
                             <button type="submit" className="btn btn-primary">
                                 {isEdit ? "Update" : "Save"}
                             </button>

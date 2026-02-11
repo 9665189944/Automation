@@ -14,14 +14,14 @@ function UserTable() {
     const [rowData, setRowData] = useState([]);
 
     const columnDefs = [
-       
+
         { headerName: "ServerIp", field: "serverIp" },
         { headerName: "UserName", field: "userName" },
         {
             headerName: "Password", field: "password", valueGetter: () => "********",
             filter: false
         },
-         {
+        {
             headerName: "Edit",
             width: 80,
             cellRenderer: (params) => (

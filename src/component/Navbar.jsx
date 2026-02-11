@@ -52,7 +52,7 @@ function Navbar() {
           </NavLink>
         )}
 
-         {hasRight("VIEW_USER") && (
+        {hasRight("VIEW_USER") && (
           <NavLink
             to="/userTable"
             style={styles.link}
@@ -71,9 +71,9 @@ function Navbar() {
           >
             SmsAutomation
           </NavLink>)}
-        
 
-          {hasRight("VIEW_TAB1") && (
+
+        {hasRight("VIEW_TAB1") && (
           <NavLink
             to="/automationMaster"
             style={styles.link}
@@ -82,7 +82,7 @@ function Navbar() {
             AutomationMaster
           </NavLink>)}
 
-         {hasRight("VIEW_TAB1") && (
+        {hasRight("VIEW_TAB1") && (
           <NavLink
             to="/calendar"
             style={styles.link}
@@ -90,7 +90,7 @@ function Navbar() {
           >
             Calendar
           </NavLink>)}
-          {hasRight("VIEW_TAB1") && (
+        {/* {hasRight("VIEW_TAB1") && (
           <NavLink
             to="/preActivity"
             style={styles.link}
@@ -105,9 +105,9 @@ function Navbar() {
             onClick={() => setOpen(false)}
           >
             Activity Table
-          </NavLink>)}
+          </NavLink>)} */}
 
-           {hasRight("VIEW_TAB1") && (
+        {hasRight("VIEW_TAB1") && (
           <NavLink
             to="/createRequest"
             style={styles.link}
@@ -136,7 +136,7 @@ function Navbar() {
             Logout
           </NavLink>
         )}
-        
+
       </div>
 
       {/* Spacer */}
@@ -152,7 +152,7 @@ const styles = {
     left: 0,
     right: 0,
     height: "56px",
-    backgroundColor: "#e1451aff",
+    backgroundColor: "#FF462D",
     color: "#fff",
     display: "flex",
     alignItems: "center",

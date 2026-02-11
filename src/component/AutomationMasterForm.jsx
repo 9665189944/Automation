@@ -54,7 +54,7 @@ function AutomationMasterForm() {
         body: JSON.stringify(form),
       });
 
-      const message = await response.text(); 
+      const message = await response.text();
       if (response.ok) {
         toast.success(message);
         setTimeout(() => {
@@ -170,7 +170,7 @@ function AutomationMasterForm() {
                   />
                 </div>
 
-                   <div className="col-md-6 mb-3">
+                <div className="col-md-6 mb-3">
                   <label className="form-label">E-mail</label>
                   <input
                     type="text"
@@ -205,7 +205,7 @@ function AutomationMasterForm() {
                   />
                 </div> */}
 
-               
+
               </div>
 
               {/* Row 6 */}

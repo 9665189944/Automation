@@ -118,236 +118,236 @@ function IssueForm() {
   };
 
   return (
-   <div className="container mt-2">
-  <div className="card shadow-sm">
-    <div className="card-body">
-      <h4 className="text-center mb-3">
-        {id ? "Edit Issue" : "Create Issue"}
-      </h4>
+    <div className="container mt-2">
+      <div className="card shadow-sm">
+        <div className="card-body">
+          <h4 className="text-center mb-3">
+            {id ? "Edit Issue" : "Create Issue"}
+          </h4>
 
-      {loading && <div className="alert alert-info">Loading...</div>}
+          {loading && <div className="alert alert-info">Loading...</div>}
 
-      <form onSubmit={handleSubmit}>
+          <form onSubmit={handleSubmit}>
 
-        {/* Row 1 */}
-        <div className="row">
-          <div className="col-md-6 mb-3">
-            <label className="form-label">Issue Name</label>
-            <input
-              className="form-control"
-              name="issueName"
-              value={form.issueName || ""}
-              onChange={handleChange}
-              required
-            />
-          </div>
+            {/* Row 1 */}
+            <div className="row">
+              <div className="col-md-6 mb-3">
+                <label className="form-label">Issue Name</label>
+                <input
+                  className="form-control"
+                  name="issueName"
+                  value={form.issueName || ""}
+                  onChange={handleChange}
+                  required
+                />
+              </div>
 
-          <div className="col-md-6 mb-3">
-            <label className="form-label">Incident Number</label>
-            <input
-              className="form-control"
-              name="incidentNumber"
-              value={form.incidentNumber || ""}
-              onChange={handleChange}
-              required
-              pattern="^INC\\d{12}$"
-            />
-          </div>
-        </div>
-
-        {/* Row 2 */}
-        <div className="row">
-          <div className="col-md-6 mb-3">
-            <label className="form-label">Issue Team</label>
-            <input
-              className="form-control"
-              name="issueRelatedTeams"
-              value={form.issueRelatedTeams || ""}
-              onChange={handleChange}
-              required
-            />
-          </div>
-
-          <div className="col-md-6 mb-3">
-            <label className="form-label">Identified By</label>
-            <input
-              className="form-control"
-              name="issueIdentifiedBy"
-              value={form.issueIdentifiedBy || ""}
-              onChange={handleChange}
-              required
-            />
-          </div>
-        </div>
-
-        {/* Row 3 */}
-        <div className="row">
-          <div className="col-md-6 mb-3">
-            <label className="form-label">Severity</label>
-            <select
-              className="form-select"
-              name="sevType"
-              value={form.sevType || ""}
-              onChange={handleChange}
-              required
-            >
-              <option value="">Select</option>
-              <option>S1</option>
-              <option>S2</option>
-              <option>S3</option>
-            </select>
-          </div>
-
-          <div className="col-md-6 mb-3">
-            <label className="form-label">Shift Person</label>
-            <select
-              className="form-select"
-              name="shiftPerson"
-              value={form.shiftPerson || ""}
-              onChange={handleChange}
-              required
-            >
-              <option value="">Select</option>
-              <option>Person A</option>
-              <option>Person B</option>
-              <option>Person C</option>
-            </select>
-          </div>
-        </div>
-
-        {/* Row 4 */}
-        <div className="row">
-          <div className="col-md-6 mb-3">
-            <label className="form-label">Issue Start Time</label>
-            <input
-              type="datetime-local"
-              className="form-control"
-              name="issueStartTime"
-              value={form.issueStartTime || ""}
-              onChange={handleChange}
-              required
-            />
-          </div>
-
-          <div className="col-md-6 mb-3">
-            <label className="form-label">Issue End Time</label>
-            <input
-              type="datetime-local"
-              className="form-control"
-              name="issueEndTime"
-              value={form.issueEndTime || ""}
-              onChange={handleChange}
-            />
-          </div>
-        </div>
-
-        {/* Row 5 */}
-        <div className="row">
-          <div className="col-md-6 mb-3">
-            <label className="form-label">Resolution</label>
-            <input
-              className="form-control"
-              name="issueResolution"
-              value={form.issueResolution || ""}
-              onChange={handleChange}
-            />
-          </div>
-
-          <div className="col-md-6 mb-3">
-            <label className="form-label">Root Cause</label>
-            <input
-              className="form-control"
-              name="issueRootCause"
-              value={form.issueRootCause || ""}
-              onChange={handleChange}
-            />
-          </div>
-        </div>
-
-        {/* Impact Apps */}
-        <div className="row">
-          <div className="col-md-6 mb-3">
-            <label className="form-label">Impact Apps</label>
-            <div
-              className="form-control"
-              style={{ cursor: "pointer" }}
-              onClick={() => setShowApps(!showApps)}
-            >
-              {form.impactApps?.length
-                ? form.impactApps.join(", ")
-                : "Select apps"}
+              <div className="col-md-6 mb-3">
+                <label className="form-label">Incident Number</label>
+                <input
+                  className="form-control"
+                  name="incidentNumber"
+                  value={form.incidentNumber || ""}
+                  onChange={handleChange}
+                  required
+                  pattern="^INC\\d{12}$"
+                />
+              </div>
             </div>
 
-            {showApps && (
-              <div className="border rounded p-2 mt-2">
-                {APP_OPTIONS.map(app => (
-                  <div className="form-check" key={app}>
-                    <input
-                      className="form-check-input"
-                      type="checkbox"
-                      checked={form.impactApps.includes(app)}
-                      onChange={() => handleCheckbox(app)}
-                    />
-                    <label className="form-check-label">{app}</label>
-                  </div>
-                ))}
+            {/* Row 2 */}
+            <div className="row">
+              <div className="col-md-6 mb-3">
+                <label className="form-label">Issue Team</label>
+                <input
+                  className="form-control"
+                  name="issueRelatedTeams"
+                  value={form.issueRelatedTeams || ""}
+                  onChange={handleChange}
+                  required
+                />
               </div>
-            )}
-          </div>
+
+              <div className="col-md-6 mb-3">
+                <label className="form-label">Identified By</label>
+                <input
+                  className="form-control"
+                  name="issueIdentifiedBy"
+                  value={form.issueIdentifiedBy || ""}
+                  onChange={handleChange}
+                  required
+                />
+              </div>
+            </div>
+
+            {/* Row 3 */}
+            <div className="row">
+              <div className="col-md-6 mb-3">
+                <label className="form-label">Severity</label>
+                <select
+                  className="form-select"
+                  name="sevType"
+                  value={form.sevType || ""}
+                  onChange={handleChange}
+                  required
+                >
+                  <option value="">Select</option>
+                  <option>S1</option>
+                  <option>S2</option>
+                  <option>S3</option>
+                </select>
+              </div>
+
+              <div className="col-md-6 mb-3">
+                <label className="form-label">Shift Person</label>
+                <select
+                  className="form-select"
+                  name="shiftPerson"
+                  value={form.shiftPerson || ""}
+                  onChange={handleChange}
+                  required
+                >
+                  <option value="">Select</option>
+                  <option>Person A</option>
+                  <option>Person B</option>
+                  <option>Person C</option>
+                </select>
+              </div>
+            </div>
+
+            {/* Row 4 */}
+            <div className="row">
+              <div className="col-md-6 mb-3">
+                <label className="form-label">Issue Start Time</label>
+                <input
+                  type="datetime-local"
+                  className="form-control"
+                  name="issueStartTime"
+                  value={form.issueStartTime || ""}
+                  onChange={handleChange}
+                  required
+                />
+              </div>
+
+              <div className="col-md-6 mb-3">
+                <label className="form-label">Issue End Time</label>
+                <input
+                  type="datetime-local"
+                  className="form-control"
+                  name="issueEndTime"
+                  value={form.issueEndTime || ""}
+                  onChange={handleChange}
+                />
+              </div>
+            </div>
+
+            {/* Row 5 */}
+            <div className="row">
+              <div className="col-md-6 mb-3">
+                <label className="form-label">Resolution</label>
+                <input
+                  className="form-control"
+                  name="issueResolution"
+                  value={form.issueResolution || ""}
+                  onChange={handleChange}
+                />
+              </div>
+
+              <div className="col-md-6 mb-3">
+                <label className="form-label">Root Cause</label>
+                <input
+                  className="form-control"
+                  name="issueRootCause"
+                  value={form.issueRootCause || ""}
+                  onChange={handleChange}
+                />
+              </div>
+            </div>
+
+            {/* Impact Apps */}
+            <div className="row">
+              <div className="col-md-6 mb-3">
+                <label className="form-label">Impact Apps</label>
+                <div
+                  className="form-control"
+                  style={{ cursor: "pointer" }}
+                  onClick={() => setShowApps(!showApps)}
+                >
+                  {form.impactApps?.length
+                    ? form.impactApps.join(", ")
+                    : "Select apps"}
+                </div>
+
+                {showApps && (
+                  <div className="border rounded p-2 mt-2">
+                    {APP_OPTIONS.map(app => (
+                      <div className="form-check" key={app}>
+                        <input
+                          className="form-check-input"
+                          type="checkbox"
+                          checked={form.impactApps.includes(app)}
+                          onChange={() => handleCheckbox(app)}
+                        />
+                        <label className="form-check-label">{app}</label>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+            </div>
+
+            {/* Row 6 */}
+            <div className="row">
+              <div className="col-md-6 mb-3">
+                <label className="form-label">Identified Time</label>
+                <input
+                  type="datetime-local"
+                  className="form-control"
+                  name="identifiedTime"
+                  value={form.identifiedTime || ""}
+                  onChange={handleChange}
+                />
+              </div>
+
+              <div className="col-md-6 mb-3">
+                <label className="form-label">Artifact</label>
+                <input
+                  type="file"
+                  className="form-control"
+                  onChange={handleFileChange}
+                />
+              </div>
+            </div>
+
+            {/* Buttons */}
+            <div className="d-flex gap-2 mt-3">
+              <button type="submit" className="btn btn-primary">
+                Save
+              </button>
+
+              <button
+                type="button"
+                className="btn btn-secondary"
+                onClick={() => navigate("/calendar")}
+              >
+                Cancel
+              </button>
+
+              {id && (
+                <button
+                  type="button"
+                  className="btn btn-danger"
+                  onClick={handleDelete}
+                >
+                  Delete
+                </button>
+              )}
+            </div>
+
+          </form>
         </div>
-
-        {/* Row 6 */}
-        <div className="row">
-          <div className="col-md-6 mb-3">
-            <label className="form-label">Identified Time</label>
-            <input
-              type="datetime-local"
-              className="form-control"
-              name="identifiedTime"
-              value={form.identifiedTime || ""}
-              onChange={handleChange}
-            />
-          </div>
-
-          <div className="col-md-6 mb-3">
-            <label className="form-label">Artifact</label>
-            <input
-              type="file"
-              className="form-control"
-              onChange={handleFileChange}
-            />
-          </div>
-        </div>
-
-        {/* Buttons */}
-        <div className="d-flex gap-2 mt-3">
-          <button type="submit" className="btn btn-primary">
-            Save
-          </button>
-
-          <button
-            type="button"
-            className="btn btn-secondary"
-            onClick={() => navigate("/calendar")}
-          >
-            Cancel
-          </button>
-
-          {id && (
-            <button
-              type="button"
-              className="btn btn-danger"
-              onClick={handleDelete}
-            >
-              Delete
-            </button>
-          )}
-        </div>
-
-      </form>
+      </div>
     </div>
-  </div>
-</div>
 
 
   );

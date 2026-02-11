@@ -93,7 +93,7 @@ function TBOUserTable() {
         style={{ height: 500, width: "100%" }}
       >
         <AgGridReact
-        theme="legacy"
+          theme="legacy"
           rowData={rowData}
           columnDefs={columnDefs}
           defaultColDef={defaultColDef}
@@ -108,37 +108,37 @@ function TBOUserTable() {
 }
 
 const styles = {
-   container: {
-        maxWidth: "100%",
-        margin: "30px",
-        fontFamily: "Arial, sans-serif"
-    },
-    header: {
-        display: "flex",
-        justifyContent: "space-between",
-        alignItems: "center",
-        marginBottom: "12px",
-        flexWrap: "wrap"
-    },
-    addButton: {
-        padding: "8px 16px",
-        fontSize: "14px",
-        backgroundColor: "#1976d2",
-        color: "#fff",
-        border: "none",
-        borderRadius: "4px",
-        cursor: "pointer"
-    },
-    searchRow: {
-        marginBottom: "10px"
-    },
-    search: {
-        padding: "8px 12px",
-        fontSize: "14px",
-        width: "260px",
-        borderRadius: "4px",
-        border: "1px solid #ccc"
-    }
+  container: {
+    maxWidth: "100%",
+    margin: "30px",
+    fontFamily: "Arial, sans-serif"
+  },
+  header: {
+    display: "flex",
+    justifyContent: "space-between",
+    alignItems: "center",
+    marginBottom: "12px",
+    flexWrap: "wrap"
+  },
+  addButton: {
+    padding: "8px 16px",
+    fontSize: "14px",
+    backgroundColor: "#1976d2",
+    color: "#fff",
+    border: "none",
+    borderRadius: "4px",
+    cursor: "pointer"
+  },
+  searchRow: {
+    marginBottom: "10px"
+  },
+  search: {
+    padding: "8px 12px",
+    fontSize: "14px",
+    width: "260px",
+    borderRadius: "4px",
+    border: "1px solid #ccc"
+  }
 };
 
 export default TBOUserTable;

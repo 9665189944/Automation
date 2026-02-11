@@ -3,40 +3,40 @@ import axios from "axios";
 
 function PreActivity({ requestId }) {
 
-     const preActivitySteps = [
-  {
-    id: 1,
-    stepName: "Backup security.xml",
-    serverName: "MFP Server",
-    status: "PENDING",
-    startTime: null,
-    endTime: null
-  },
-  {
-    id: 2,
-    stepName: "Backup resource.xml",
-    serverName: "MFP Server",
-    status: "PENDING",
-    startTime: null,
-    endTime: null
-  },
-  {
-    id: 3,
-    stepName: "Take TAR backup",
-    serverName: "ESL Server",
-    status: "PENDING",
-    startTime: null,
-    endTime: null
-  },
-  {
-    id: 4,
-    stepName: "Backup Cron jobs",
-    serverName: "Orisale",
-    status: "PENDING",
-    startTime: null,
-    endTime: null
-  }
-];
+  const preActivitySteps = [
+    {
+      id: 1,
+      stepName: "Backup security.xml",
+      serverName: "MFP Server",
+      status: "PENDING",
+      startTime: null,
+      endTime: null
+    },
+    {
+      id: 2,
+      stepName: "Backup resource.xml",
+      serverName: "MFP Server",
+      status: "PENDING",
+      startTime: null,
+      endTime: null
+    },
+    {
+      id: 3,
+      stepName: "Take TAR backup",
+      serverName: "ESL Server",
+      status: "PENDING",
+      startTime: null,
+      endTime: null
+    },
+    {
+      id: 4,
+      stepName: "Backup Cron jobs",
+      serverName: "Orisale",
+      status: "PENDING",
+      startTime: null,
+      endTime: null
+    }
+  ];
 
   const [steps, setSteps] = useState(preActivitySteps);
   const [loading, setLoading] = useState(false);
@@ -47,7 +47,7 @@ function PreActivity({ requestId }) {
     );
     setSteps(res.data);
   };
-  
+
 
   useEffect(() => {
     loadSteps();
@@ -135,7 +135,7 @@ function PreActivity({ requestId }) {
           ))}
         </tbody>
       </table>
-      
+
 
       <button
         disabled={progress !== 100 || loading}

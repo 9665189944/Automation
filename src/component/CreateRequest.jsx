@@ -2,7 +2,7 @@ import { useState } from "react";
 import ActivityTable from "./ActivityTable";
 
 function CreateRequest() {
-    const currentUser = {
+  const currentUser = {
     name: "Akshay",
     role: "MAKER"
   };
